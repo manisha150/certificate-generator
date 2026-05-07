@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Certificate Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎓 Certificate Generator</h1>
+
+    <form id="certForm">
+      <input type="text" id="name" placeholder="Enter Name" required>
+      <input type="text" id="role" placeholder="Enter Role" required>
+      <input type="text" id="event" placeholder="Event Name" required>
+      <input type="date" id="date" required>
+
+      <button type="submit">Generate Certificate</button>
+    </form>
+  </div>
+
+  <!-- Certificate -->
+  <div class="certificate" id="certificate">
+    <h2>CERTIFICATE OF ACHIEVEMENT</h2>
+
+    <p>This certificate is proudly presented to</p>
+
+    <h1 id="certName">Name</h1>
+
+    <p>For successfully working as</p>
+
+    <h3 id="certRole">Role</h3>
+
+    <p>In</p>
+
+    <h3 id="certEvent">Event</h3>
+
+    <p>Date: <span id="certDate"></span></p>
+    <p>Certificate ID: <span id="certId"></span></p>
+    <button class="download-btn" onclick="downloadCertificate()">
+  Download Certificate
+</button>
+  </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
